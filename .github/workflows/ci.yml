@@ -28,6 +28,10 @@ jobs:
       - name: Cho phép tạo trigger (log_bin)
         run: mysql -h127.0.0.1 -uroot -proot -e "SET GLOBAL log_bin_trust_function_creators = 1;"
       - run: ./vendor/bin/pint --test
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci && npm run build
       - name: Test
         env:
           DB_CONNECTION: mysql
@@ -37,8 +41,4 @@ jobs:
           DB_USERNAME: root
           DB_PASSWORD: root
         run: php artisan test
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: npm ci && npm run build
       - run: composer audit
