@@ -4,6 +4,9 @@
 
 ## [Chưa phát hành]
 
+### 2026-12-19 – Vá bảo mật thư viện
+- Nâng Guzzle 8.8.1, Symfony 8.2.2 (13 gói);  không còn cảnh báo.
+
 ### 2026-12-19 – Banner cổng nhà thờ trên mọi màn
 - `partials/hall.blade.php` dùng chung: bản đầy đủ ở Tổng quan, Cây gia phả, đăng nhập/lời mời/đặt mật khẩu; bản thu gọn (mái + bảng tên) ở các màn còn lại, không in ra.
 - Bỏ biển hoành phi cũ (`partials/clan-board`); trang đăng nhập chuyển thành banner trên, biểu mẫu dưới.
